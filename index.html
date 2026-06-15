@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUBRA — Carne Cultivada do Futuro</title>
+  <meta name="description" content="RUBRA é uma empresa brasileira pioneira em carne cultivada em laboratório, integrando biotecnologia avançada e princípios de biorrefinaria para uma alimentação sustentável e ética." />
+  <meta property="og:title" content="RUBRA — Carne Cultivada do Futuro" />
+  <meta property="og:description" content="Descubra como a RUBRA está revolucionando a proteína animal com ciência, sustentabilidade e sabor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">RUBRA</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#historia" class="nav-link">Nossa História</a></li>
+        <li><a href="#como-produzimos" class="nav-link">Como Produzimos</a></li>
+        <li><a href="#ciencia" class="nav-link">A Ciência</a></li>
+        <li><a href="#produto" class="nav-link">Nosso Produto</a></li>
+        <li><a href="#sustentabilidade" class="nav-link">Sustentabilidade</a></li>
+        <li><a href="#biorefinaria" class="nav-link">Biorrefinaria</a></li>
+        <li><a href="#mercado" class="nav-link">Mercado</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-anim">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down">
+        <span>🇧🇷 Inovação Brasileira</span>
+      </div>
+      <h1 class="hero-title" data-aos="fade-up">
+        A Carne que<br />
+        <span class="gradient-text">Muda o Mundo</span>
+      </h1>
+      <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
+        Cultivada em laboratório. Sem sofrimento animal. Sem devastação ambiental.<br />
+        <strong>Com todo o sabor que você conhece.</strong>
+      </p>
+      <div class="hero-cta-group" data-aos="fade-up" data-aos-delay="200">
+        <a href="#como-produzimos" class="btn btn-primary" id="hero-cta-primary">Como Produzimos</a>
+        <a href="#produto" class="btn btn-ghost" id="hero-cta-ghost">Nosso Produto</a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-card">
+          <span class="stat-num">96%</span>
+          <span class="stat-label">Menos emissão de CO₂</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-num">99%</span>
+          <span class="stat-label">Menos uso de solo</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-num">82%</span>
+          <span class="stat-label">Menos consumo de água</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Role para explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ NOSSA HISTÓRIA ═══════════════ -->
+  <section id="historia" class="section historia-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Sobre Nós</span>
+        <h2 class="section-title">Nossa <span class="gradient-text">História</span></h2>
+        <p class="section-desc">De uma ideia ousada à vanguarda da biotecnologia alimentar brasileira.</p>
+      </div>
+      <div class="historia-grid">
+        <div class="historia-text" data-aos="fade-right">
+          <p class="historia-lead">
+            A <strong>RUBRA</strong> nasceu da convergência entre ciência, propósito e urgência climática. Fundada por pesquisadores e empreendedores apaixonados por biotecnologia, nossa empresa surgiu com uma missão clara: <em>provar que é possível alimentar o mundo sem destruí-lo.</em>
+          </p>
+          <p>
+            O nome <strong>RUBRA</strong> — do latim, "vermelha" — é uma homenagem à cor da carne, ao sangue que pulsa na inovação e ao vermelho do progresso brasileiro. Somos vermelhos de paixão por ciência e de comprometimento com o futuro.
+          </p>
+          <p>
+            Integramos os princípios de <strong>biorrefinaria</strong>: aproveitamos cada subproduto do processo, fechamos ciclos de insumos e transformamos resíduos em recursos. Nossa planta piloto em operação demonstra que carne cultivada e sustentabilidade real caminham juntas.
+          </p>
+          <div class="missao-cards">
+            <div class="missao-card" id="missao-card-missao">
+              <span class="missao-icon">🎯</span>
+              <div>
+                <strong>Missão</strong>
+                <p>Produzir proteína de alta qualidade com impacto ambiental mínimo e sem crueldade animal.</p>
+              </div>
+            </div>
+            <div class="missao-card" id="missao-card-visao">
+              <span class="missao-icon">🔭</span>
+              <div>
+                <strong>Visão</strong>
+                <p>Ser a principal empresa de carne cultivada da América Latina até 2030.</p>
+              </div>
+            </div>
+            <div class="missao-card" id="missao-card-valores">
+              <span class="missao-icon">💡</span>
+              <div>
+                <strong>Valores</strong>
+                <p>Ciência rigorosa, transparência radical, sustentabilidade integrada e inovação contínua.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="historia-timeline" data-aos="fade-left">
+          <div class="timeline-item" id="timeline-2020">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2020</span>
+              <h4>A Faísca</h4>
+              <p>Grupo de pesquisadores da USP e UNICAMP unem forças em torno da ideia de carne cultivada no Brasil.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="timeline-2021">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2021</span>
+              <h4>Fundação da RUBRA</h4>
+              <p>Constituição oficial da empresa, primeiros investimentos-anjo e início do P&D em laboratório.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="timeline-2022">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2022</span>
+              <h4>Primeiro Protótipo</h4>
+              <p>Produção do primeiro tecido muscular bovino cultivado em escala de laboratório. Marco histórico interno.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="timeline-2023">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2023</span>
+              <h4>Integração Biorrefinaria</h4>
+              <p>Desenvolvimento do modelo circular: reaproveitamento de soro de cultivo e biomassa residual.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="timeline-2024">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2024</span>
+              <h4>Planta Piloto</h4>
+              <p>Inauguração da planta piloto com capacidade de 50 kg/mês. Parceria com FAPESP e BNDES.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="timeline-2025">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2025 →</span>
+              <h4>Scale-up</h4>
+              <p>Rodada Série A, expansão da capacidade produtiva e início das negociações regulatórias com ANVISA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ COMO PRODUZIMOS ═══════════════ -->
+  <section id="como-produzimos" class="section producao-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Processo</span>
+        <h2 class="section-title">Como <span class="gradient-text">Produzimos</span></h2>
+        <p class="section-desc">Da biópsia minimamente invasiva ao produto final, cada etapa é controlada com precisão científica.</p>
+      </div>
+
+      <!-- Etapas de Produção -->
+      <div class="etapas-grid">
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="0" id="etapa-1">
+          <div class="etapa-num">01</div>
+          <div class="etapa-icon">🔬</div>
+          <h3>Biópsia Celular</h3>
+          <p>Células-tronco musculares (miossatélites) são extraídas por biópsia minimamente invasiva de bovinos selecionados, <strong>sem sacrifício animal</strong>. O processo é rápido, indolor e semelhante a uma coleta de sangue.</p>
+          <div class="etapa-source">
+            <span class="source-label">Origem:</span>
+            <span>Bovinos certificados, criados em bem-estar animal</span>
+          </div>
+        </div>
+
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="80" id="etapa-2">
+          <div class="etapa-num">02</div>
+          <div class="etapa-icon">🧫</div>
+          <h3>Cultura Celular</h3>
+          <p>As células são colocadas em meios de cultivo ricos em nutrientes (aminoácidos, vitaminas, fatores de crescimento), onde se multiplicam exponencialmente em incubadoras com temperatura e CO₂ controlados.</p>
+          <div class="etapa-source">
+            <span class="source-label">Insumos:</span>
+            <span>Meio basal + fatores de crescimento livres de soro fetal</span>
+          </div>
+        </div>
+
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="160" id="etapa-3">
+          <div class="etapa-num">03</div>
+          <div class="etapa-icon">⚗️</div>
+          <h3>Biorreator</h3>
+          <p>As células são transferidas para biorreatores de grande escala — câmaras estéreis onde crescem em suspensão ou em microcarreadores. O ambiente imita o corpo humano: 37°C, pH 7,4 e oxigenação controlada.</p>
+          <div class="etapa-source">
+            <span class="source-label">Tecnologia:</span>
+            <span>Biorreatores de perfusão contínua RUBRA BioTech™</span>
+          </div>
+        </div>
+
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="240" id="etapa-4">
+          <div class="etapa-num">04</div>
+          <div class="etapa-icon">🏗️</div>
+          <h3>Scaffold & Diferenciação</h3>
+          <p>As células são semeadas em arcabouços (scaffolds) biodegradáveis à base de proteínas vegetais. Estímulos mecânicos e elétricos induzem a <strong>diferenciação em fibras musculares</strong>, formando textura real de carne.</p>
+          <div class="etapa-source">
+            <span class="source-label">Material:</span>
+            <span>Scaffolds de metilcelulose + proteína de soja texturizada</span>
+          </div>
+        </div>
+
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="320" id="etapa-5">
+          <div class="etapa-num">05</div>
+          <div class="etapa-icon">🧪</div>
+          <h3>Maturação & Controle</h3>
+          <p>O tecido cultivado passa por maturação controlada, desenvolvendo cor, textura e perfil de gordura característicos. Análises microbiológicas, nutricionais e sensoriais garantem conformidade total com padrões alimentares.</p>
+          <div class="etapa-source">
+            <span class="source-label">Garantia:</span>
+            <span>BPF (Boas Práticas de Fabricação) + rastreabilidade total</span>
+          </div>
+        </div>
+
+        <div class="etapa-card" data-aos="fade-up" data-aos-delay="400" id="etapa-6">
+          <div class="etapa-num">06</div>
+          <div class="etapa-icon">📦</div>
+          <h3>Processamento & Embalagem</h3>
+          <p>O produto é cortado, porcionado e embalado em atmosfera modificada, garantindo conservação sem conservantes artificiais. Embalagens recicláveis reforçam o compromisso ambiental da RUBRA.</p>
+          <div class="etapa-source">
+            <span class="source-label">Subprodutos:</span>
+            <span>Soro residual → fertilizante orgânico (biorrefinaria)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fluxograma -->
+      <div class="fluxograma-wrapper" data-aos="fade-up">
+        <h3 class="fluxo-title">Fluxograma do Processo RUBRA</h3>
+        <div class="fluxograma-container" id="fluxograma">
+
+          <!-- Node 1 -->
+          <div class="fluxo-node" id="fluxo-node-1">
+            <div class="fluxo-node-inner">
+              <span class="fluxo-icon">🐄</span>
+              <span class="fluxo-label">Biópsia</span>
+            </div>
+          </div>
+          <div class="fluxo-arrow" aria-hidden="true">→</div>
+
+          <!-- Node 2 -->
+          <div class="fluxo-node" id="fluxo-node-2">
+            <div class="fluxo-node-inner">
+              <span class="fluxo-icon">🧫</span>
+              <span class="fluxo-label">Cultura Celular</span>
+            </div>
+          </div>
+          <div class="fluxo-arrow" aria-hidden="true">→</div>
+
+          <!-- Node 3 -->
+          <div class="fluxo-node" id="fluxo-node-3">
+            <div class="fluxo-node-inner">
+              <span class="fluxo-icon">⚗️</span>
+              <span class="fluxo-label">Biorreator</span>
+            </div>
+          </div>
+          <div class="fluxo-arrow fluxo-arrow-down" aria-hidden="true">↓</div>
+
+          <!-- Row 2 -->
+          <div class="fluxo-row-2">
+            <div class="fluxo-node" id="fluxo-node-6">
+              <div class="fluxo-node-inner">
+                <span class="fluxo-icon">📦</span>
+                <span class="fluxo-label">Embalagem</span>
+              </div>
+            </div>
+            <div class="fluxo-arrow" style="transform:scaleX(-1)" aria-hidden="true">→</div>
+
+            <div class="fluxo-node" id="fluxo-node-5">
+              <div class="fluxo-node-inner">
+                <span class="fluxo-icon">🧪</span>
+                <span class="fluxo-label">Maturação</span>
+              </div>
+            </div>
+            <div class="fluxo-arrow" style="transform:scaleX(-1)" aria-hidden="true">→</div>
+
+            <div class="fluxo-node" id="fluxo-node-4">
+              <div class="fluxo-node-inner">
+                <span class="fluxo-icon">🏗️</span>
+                <span class="fluxo-label">Scaffold</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subproduto lateral -->
+          <div class="fluxo-subproduto" data-aos="fade-left">
+            <div class="subproduto-line"></div>
+            <div class="subproduto-box" id="subproduto-box">
+              <span>♻️ Soro Residual</span>
+              <span class="sub-arrow">↓</span>
+              <span>🌱 Biorrefinaria</span>
+              <span class="sub-arrow">↓</span>
+              <span>💧 Fertilizante / Biogás</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legenda biorrefinaria no fluxo -->
+        <div class="fluxo-legenda">
+          <div class="legenda-item">
+            <div class="legenda-dot dot-red"></div>
+            <span>Processo Principal</span>
+          </div>
+          <div class="legenda-item">
+            <div class="legenda-dot dot-green"></div>
+            <span>Valorização de Subprodutos (Biorrefinaria)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ A CIÊNCIA POR TRÁS ═══════════════ -->
+  <section id="ciencia" class="section ciencia-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Biotecnologia</span>
+        <h2 class="section-title">A Ciência <span class="gradient-text">por Trás</span></h2>
+        <p class="section-desc">Quatro pilares científicos que tornam a carne RUBRA uma realidade.</p>
+      </div>
+      <div class="ciencia-tabs" data-aos="fade-up">
+        <button class="tab-btn active" id="tab-celulas" data-tab="celulas">Células-Tronco</button>
+        <button class="tab-btn" id="tab-scaffolds" data-tab="scaffolds">Scaffolds</button>
+        <button class="tab-btn" id="tab-biorreator" data-tab="biorreator">Biorreatores</button>
+        <button class="tab-btn" id="tab-meio" data-tab="meio">Meios de Cultivo</button>
+      </div>
+
+      <div class="ciencia-content">
+        <div class="tab-panel active" id="panel-celulas">
+          <div class="ciencia-panel-grid">
+            <div class="ciencia-text">
+              <h3>Células Satélites Musculares</h3>
+              <p>As células satélites (miossatélites) são células-tronco específicas do tecido muscular, responsáveis pela regeneração natural dos músculos após lesões. Dormentes entre as fibras musculares, elas são ativadas por sinais bioquímicos.</p>
+              <p>Na RUBRA, isolamos essas células por biópsia e as ativamos <em>in vitro</em>, explorando sua capacidade natural de <strong>proliferação e diferenciação</strong> em fibras musculares maduras — idênticas às do músculo do animal.</p>
+              <ul class="ciencia-list">
+                <li>Alta capacidade proliferativa: 1 célula → bilhões em semanas</li>
+                <li>Diferenciação controlada por hormônios e estímulos físicos</li>
+                <li>Genoma íntegro: sem modificação genética</li>
+                <li>Células 100% bovinas autênticas</li>
+              </ul>
+            </div>
+            <div class="ciencia-visual">
+              <div class="cell-diagram" id="cell-anim">
+                <div class="cell-outer">
+                  <div class="cell-nucleus">Núcleo</div>
+                  <div class="cell-label top">Membrana plasmática</div>
+                  <div class="cell-label bottom">Miofibrilas em formação</div>
+                  <div class="cell-satellite s1">🔴</div>
+                  <div class="cell-satellite s2">🔴</div>
+                  <div class="cell-satellite s3">🔴</div>
+                </div>
+                <p class="cell-caption">Célula satélite em processo de diferenciação miogênica</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-scaffolds">
+          <div class="ciencia-panel-grid">
+            <div class="ciencia-text">
+              <h3>Scaffolds — Arcabouços Celulares</h3>
+              <p>Um scaffold é uma estrutura tridimensional que serve de "andaime" para as células se fixarem, se organizarem e se diferenciarem em tecido muscular com textura real. Sem scaffolds, as células crescem em camadas planas e não formam a estrutura fibrosa da carne.</p>
+              <p>A RUBRA utiliza scaffolds <strong>biocompatíveis e biodegradáveis</strong>, desenvolvidos a partir de proteínas vegetais e polissacarídeos, eliminando qualquer componente animal na estrutura de suporte.</p>
+              <ul class="ciencia-list">
+                <li>Base: metilcelulose + proteína de soja isolada</li>
+                <li>Porosidade controlada para vascularização de nutrientes</li>
+                <li>Degrada-se durante o processamento térmico</li>
+                <li>Totalmente seguro para consumo humano</li>
+              </ul>
+            </div>
+            <div class="ciencia-visual">
+              <div class="scaffold-diagram" id="scaffold-anim">
+                <div class="scaffold-grid">
+                  <div class="scaffold-fiber"></div>
+                  <div class="scaffold-fiber"></div>
+                  <div class="scaffold-fiber"></div>
+                  <div class="scaffold-fiber"></div>
+                  <div class="scaffold-cell">●</div>
+                  <div class="scaffold-cell">●</div>
+                  <div class="scaffold-cell">●</div>
+                </div>
+                <p class="cell-caption">Estrutura porosa 3D com células aderidas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-biorreator">
+          <div class="ciencia-panel-grid">
+            <div class="ciencia-text">
+              <h3>Biorreatores de Perfusão</h3>
+              <p>O biorreator é o coração da produção de carne cultivada. É uma câmara estéril e controlada que reproduz as condições do interior do corpo animal, permitindo que as células cresçam em grande escala sem contaminação.</p>
+              <p>Os biorreatores RUBRA BioTech™ utilizam sistema de <strong>perfusão contínua</strong>: nutrientes chegam constantemente às células e resíduos metabólicos são removidos em tempo real, mantendo o ambiente ideal de crescimento.</p>
+              <ul class="ciencia-list">
+                <li>Temperatura: 37°C ± 0,1°C (controle de precisão)</li>
+                <li>pH: 7,35–7,45 (tamponamento automatizado)</li>
+                <li>O₂: 20% — CO₂: 5% (atmosfera controlada)</li>
+                <li>Capacidade atual: até 500L por ciclo de cultivo</li>
+              </ul>
+            </div>
+            <div class="ciencia-visual">
+              <div class="bioreactor-diagram" id="bioreator-anim">
+                <div class="bioreactor-body">
+                  <div class="bio-tank">
+                    <div class="bio-liquid"></div>
+                    <div class="bio-bubbles">
+                      <span class="bubble b1">○</span>
+                      <span class="bubble b2">○</span>
+                      <span class="bubble b3">○</span>
+                    </div>
+                    <div class="bio-stirrer">⚙</div>
+                  </div>
+                  <div class="bio-params">
+                    <div class="bio-param">🌡️ 37°C</div>
+                    <div class="bio-param">⚡ pH 7.4</div>
+                    <div class="bio-param">💨 5% CO₂</div>
+                  </div>
+                </div>
+                <p class="cell-caption">Biorreator de perfusão contínua RUBRA BioTech™</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-meio">
+          <div class="ciencia-panel-grid">
+            <div class="ciencia-text">
+              <h3>Meios de Cultivo Livres de Soro</h3>
+              <p>O meio de cultivo é o "alimento" das células — uma solução aquosa contendo tudo que elas precisam para sobreviver e proliferar. Historicamente, utilizava-se Soro Fetal Bovino (SFB), um subproduto eticamente controverso.</p>
+              <p>A RUBRA desenvolveu meios de cultivo <strong>100% livres de SFB</strong>, formulados com ingredientes de origem vegetal e leveduras, em parceria com universidades brasileiras. Isso elimina a principal barreira ética e regulatória do setor.</p>
+              <ul class="ciencia-list">
+                <li>Aminoácidos essenciais: fonte vegetal (soja, ervilha)</li>
+                <li>Fatores de crescimento: IGF-1 e FGF produzidos por fermentação</li>
+                <li>Vitaminas e minerais: formulação própria RUBRA</li>
+                <li>Custo 60% menor que meios convencionais com SFB</li>
+              </ul>
+            </div>
+            <div class="ciencia-visual">
+              <div class="meio-diagram" id="meio-anim">
+                <div class="meio-flask">
+                  <div class="meio-liquid-wrapper">
+                    <div class="meio-liquid"></div>
+                  </div>
+                  <div class="meio-components">
+                    <span>💊 Aminoácidos</span>
+                    <span>🧬 Fatores de Crescimento</span>
+                    <span>🌿 Vitaminas Vegetais</span>
+                  </div>
+                </div>
+                <p class="cell-caption">Meio de cultivo livre de soro fetal bovino</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ NOSSO PRODUTO ═══════════════ -->
+  <section id="produto" class="section produto-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Produto</span>
+        <h2 class="section-title">Nosso <span class="gradient-text">Produto</span></h2>
+        <p class="section-desc">Proteína de alta qualidade, sem compromissos com ética ou sabor.</p>
+      </div>
+      <div class="produto-grid">
+        <!-- Cortes -->
+        <div class="cortes-col" data-aos="fade-right">
+          <h3 class="subsection-title">Linha de Cortes RUBRA</h3>
+          <div class="corte-cards">
+            <div class="corte-card" id="corte-burger">
+              <div class="corte-img">🍔</div>
+              <div class="corte-info">
+                <h4>RUBRA Burger</h4>
+                <p>Hambúrguer cultivado com 80% músculo + 20% gordura intramuscular. Textura e suculência idênticas ao convencional.</p>
+                <div class="corte-tags">
+                  <span class="tag">Sem antibióticos</span>
+                  <span class="tag">Sem hormônios</span>
+                </div>
+              </div>
+            </div>
+            <div class="corte-card" id="corte-mince">
+              <div class="corte-img">🥩</div>
+              <div class="corte-info">
+                <h4>RUBRA Mince</h4>
+                <p>Carne moída cultivada para molhos, recheios e preparações culinárias. Versatilidade total na cozinha.</p>
+                <div class="corte-tags">
+                  <span class="tag">Alta proteína</span>
+                  <span class="tag">Baixo colesterol</span>
+                </div>
+              </div>
+            </div>
+            <div class="corte-card" id="corte-strip">
+              <div class="corte-img">🥦</div>
+              <div class="corte-info">
+                <h4>RUBRA Strip</h4>
+                <p>Tiras de músculo cultivado com textura firme, ideal para grelhados, stir-fry e preparações orientais.</p>
+                <div class="corte-tags">
+                  <span class="tag">Textura real</span>
+                  <span class="tag">Zero crueldade</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Perfil Nutricional -->
+        <div class="nutri-col" data-aos="fade-left">
+          <h3 class="subsection-title">Perfil Nutricional Comparativo</h3>
+          <p class="nutri-desc">Por 100g de produto — RUBRA vs. carne bovina convencional</p>
+          <div class="nutri-chart-container">
+            <canvas id="nutriChart" aria-label="Gráfico de perfil nutricional comparativo"></canvas>
+          </div>
+          <div class="diferenciais">
+            <div class="diferencial-item" id="dif-antibiotico">
+              <span class="dif-icon">✅</span>
+              <div>
+                <strong>Sem antibióticos</strong>
+                <p>Processo estéril elimina necessidade de antimicrobianos, reduzindo o risco de resistência bacteriana.</p>
+              </div>
+            </div>
+            <div class="diferencial-item" id="dif-rastreavel">
+              <span class="dif-icon">✅</span>
+              <div>
+                <strong>100% rastreável</strong>
+                <p>Cada lote tem código de origem e histórico completo de produção acessível ao consumidor.</p>
+              </div>
+            </div>
+            <div class="diferencial-item" id="dif-patogenos">
+              <span class="dif-icon">✅</span>
+              <div>
+                <strong>Risco zero de zoonoses</strong>
+                <p>Produzida em ambiente estéril — sem Salmonella, E. coli O157:H7 ou outros patógenos de origem animal.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SUSTENTABILIDADE ═══════════════ -->
+  <section id="sustentabilidade" class="section sustenta-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Impacto Ambiental</span>
+        <h2 class="section-title">Sustentabilidade <span class="gradient-text">&amp; Impacto</span></h2>
+        <p class="section-desc">Números reais que provam que escolher RUBRA é escolher o planeta.</p>
+      </div>
+      <div class="sustenta-intro" data-aos="fade-up">
+        <p>A pecuária convencional é responsável por <strong>14,5% das emissões globais de gases de efeito estufa</strong> (FAO, 2023), além de ser a principal causa de desmatamento e consumo hídrico no Brasil. A carne cultivada representa uma ruptura radical com esse paradigma.</p>
+      </div>
+      <div class="charts-grid">
+        <div class="chart-card" data-aos="fade-up" data-aos-delay="0">
+          <h4>Emissões de CO₂ (kg por kg de carne)</h4>
+          <canvas id="co2Chart" aria-label="Gráfico de emissões de CO2"></canvas>
+        </div>
+        <div class="chart-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>Consumo de Água (litros por kg)</h4>
+          <canvas id="aguaChart" aria-label="Gráfico de consumo de agua"></canvas>
+        </div>
+        <div class="chart-card" data-aos="fade-up" data-aos-delay="200">
+          <h4>Uso de Solo (m² por kg)</h4>
+          <canvas id="soloChart" aria-label="Gráfico de uso de solo"></canvas>
+        </div>
+      </div>
+      <div class="sustenta-badges" data-aos="fade-up">
+        <div class="badge-item" id="badge-co2">
+          <div class="badge-circle red">96%</div>
+          <span>Menos CO₂</span>
+        </div>
+        <div class="badge-item" id="badge-agua">
+          <div class="badge-circle blue">82%</div>
+          <span>Menos Água</span>
+        </div>
+        <div class="badge-item" id="badge-solo">
+          <div class="badge-circle green">99%</div>
+          <span>Menos Solo</span>
+        </div>
+        <div class="badge-item" id="badge-energia">
+          <div class="badge-circle gold">45%</div>
+          <span>Menos Energia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONEXÃO BIORREFINARIA ═══════════════ -->
+  <section id="biorefinaria" class="section biorref-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Biorrefinaria</span>
+        <h2 class="section-title">Conexão <span class="gradient-text">Biorrefinaria</span></h2>
+        <p class="section-desc">Desperdício zero. Ciclo fechado. Cada subproduto vira recurso.</p>
+      </div>
+
+      <div class="biorref-intro" data-aos="fade-up">
+        <p>O conceito de <strong>biorrefinaria</strong> vai além do processo produtivo principal: é um modelo industrial onde <em>todos os fluxos de matéria e energia são aproveitados</em>, transformando resíduos em produtos de valor agregado. A RUBRA integra esse modelo desde sua concepção.</p>
+      </div>
+
+      <div class="ciclo-wrapper" data-aos="fade-up">
+        <h3 class="ciclo-title">Ciclo Integrado RUBRA</h3>
+        <div class="ciclo-diagram">
+          <!-- Central -->
+          <div class="ciclo-center" id="ciclo-center">
+            <span class="ciclo-center-icon">⚗️</span>
+            <span>Biorreator</span>
+          </div>
+          <!-- Setas e nós -->
+          <div class="ciclo-nodes">
+            <div class="ciclo-node cn-top" id="ciclo-biopsia">
+              <span>🐄 Biópsia</span>
+              <span class="ciclo-sub">Entrada mínima</span>
+            </div>
+            <div class="ciclo-node cn-right" id="ciclo-soro">
+              <span>💧 Soro Residual</span>
+              <span class="ciclo-sub">→ Fertilizante orgânico</span>
+            </div>
+            <div class="ciclo-node cn-bottom" id="ciclo-biomassa">
+              <span>🌿 Biomassa Celular</span>
+              <span class="ciclo-sub">→ Ração animal / Biogás</span>
+            </div>
+            <div class="ciclo-node cn-left" id="ciclo-embalagem">
+              <span>♻️ Embalagens</span>
+              <span class="ciclo-sub">→ 100% recicláveis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="biorref-cards" data-aos="fade-up">
+        <div class="biorref-card" id="biorref-soro">
+          <div class="biorref-icon">💧</div>
+          <h4>Soro de Cultivo</h4>
+          <p>O meio de cultivo gasto contém aminoácidos e vitaminas residuais. Após tratamento, é transformado em <strong>biofertilizante líquido</strong> para uso agrícola, fechando o ciclo de nutrientes.</p>
+          <div class="biorref-chain">Biorreator → Tratamento → Fertilizante</div>
+        </div>
+        <div class="biorref-card" id="biorref-biomassa">
+          <div class="biorref-icon">🌿</div>
+          <h4>Biomassa Residual</h4>
+          <p>Células que não atingem o padrão de produto final são direcionadas para <strong>digestão anaeróbica</strong>, gerando biogás (energia) e digestato (fertilizante sólido).</p>
+          <div class="biorref-chain">Células Residuais → Digestor → Biogás + Fertilizante</div>
+        </div>
+        <div class="biorref-card" id="biorref-agua">
+          <div class="biorref-icon">🔄</div>
+          <h4>Água Recirculada</h4>
+          <p>A água utilizada no processo é <strong>tratada e recirculada</strong> internamente, atingindo 95% de reutilização. O efluente final é de qualidade superior ao esgoto doméstico.</p>
+          <div class="biorref-chain">Uso → Tratamento → Recirculação (95%)</div>
+        </div>
+        <div class="biorref-card" id="biorref-co2">
+          <div class="biorref-icon">🌬️</div>
+          <h4>CO₂ do Biorreator</h4>
+          <p>O CO₂ gerado no controle de pH dos biorreatores é capturado e reutilizado na própria planta para cultivo de <strong>microalgas</strong>, que produzem ômega-3 para enriquecimento do produto.</p>
+          <div class="biorref-chain">CO₂ → Cultivo de Microalgas → Ômega-3</div>
+        </div>
+      </div>
+
+      <div class="zero-waste-banner" data-aos="fade-up">
+        <div class="zero-waste-inner">
+          <span class="zw-icon">♻️</span>
+          <div>
+            <h3>Desperdício Zero</h3>
+            <p>Na RUBRA, <strong>100% dos fluxos de saída do processo</strong> têm destinação produtiva. Não geramos resíduos — geramos recursos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MERCADO & FUTURO ═══════════════ -->
+  <section id="mercado" class="section mercado-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Contexto Global</span>
+        <h2 class="section-title">Mercado <span class="gradient-text">&amp; Futuro</span></h2>
+        <p class="section-desc">O mercado de proteína cultivada está em explosão. A RUBRA está posicionada para liderar no Brasil.</p>
+      </div>
+
+      <div class="mercado-stats-grid" data-aos="fade-up">
+        <div class="mstat-card" id="mstat-mercado">
+          <div class="mstat-icon">🌍</div>
+          <div class="mstat-num counter" data-target="25">0</div>
+          <div class="mstat-suffix">bilhões USD</div>
+          <div class="mstat-label">Mercado global projetado para 2030</div>
+        </div>
+        <div class="mstat-card" id="mstat-empresas">
+          <div class="mstat-icon">🏢</div>
+          <div class="mstat-num counter" data-target="170">0</div>
+          <div class="mstat-suffix">+</div>
+          <div class="mstat-label">Empresas ativas no setor mundialmente</div>
+        </div>
+        <div class="mstat-card" id="mstat-investimento">
+          <div class="mstat-icon">💰</div>
+          <div class="mstat-num counter" data-target="3">0</div>
+          <div class="mstat-suffix">bi USD</div>
+          <div class="mstat-label">Investimentos globais entre 2020–2024</div>
+        </div>
+        <div class="mstat-card" id="mstat-brasil">
+          <div class="mstat-icon">🇧🇷</div>
+          <div class="mstat-num counter" data-target="1">0</div>
+          <div class="mstat-suffix">ª</div>
+          <div class="mstat-label">Maior produtora de carne cultivada da AL</div>
+        </div>
+      </div>
+
+      <div class="mercado-grid">
+        <div class="mercado-text" data-aos="fade-right">
+          <h3>O Contexto Global</h3>
+          <p>Cingapura foi o primeiro país a aprovar carne cultivada para venda ao consumidor (2020). EUA, Israel, Holanda e Austrália aceleram aprovações regulatórias. O mundo está se movendo rapidamente em direção à proteína cultivada como solução para a crise alimentar do século XXI.</p>
+          <p>Com 215 milhões de habitantes e uma das maiores tradições de consumo de carne do mundo, o <strong>Brasil é um mercado estratégico</strong>. Simultaneamente, é o maior exportador de proteína animal e tem um papel crucial a desempenhar na transição proteica global.</p>
+          <div class="posicionamento-box" id="posicionamento-box">
+            <h4>Posicionamento RUBRA</h4>
+            <ul>
+              <li>🎯 Foco inicial: mercado gourmet e food service premium</li>
+              <li>📜 Processo regulatório ANVISA em andamento</li>
+              <li>🤝 Parceria com redes de restaurantes sustentáveis</li>
+              <li>🌱 Modelo de biorrefinaria como diferencial ESG</li>
+              <li>📈 Previsão de comercialização: 2026–2027</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mercado-chart-col" data-aos="fade-left">
+          <h3>Projeção de Mercado Global</h3>
+          <canvas id="mercadoChart" aria-label="Gráfico de projeção de mercado"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FAQ ═══════════════ -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Dúvidas</span>
+        <h2 class="section-title">Perguntas <span class="gradient-text">Frequentes</span></h2>
+        <p class="section-desc">Respostas diretas às perguntas que todos têm sobre carne cultivada.</p>
+      </div>
+      <div class="faq-list" data-aos="fade-up">
+        <div class="faq-item" id="faq-segura">
+          <button class="faq-question" aria-expanded="false">
+            <span>É seguro comer carne cultivada?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim. A carne cultivada passa por controles de segurança alimentar ainda mais rigorosos que a carne convencional. Produzida em ambiente estéril e controlado, ela é livre de patógenos como Salmonella, E. coli e Listeria. Órgãos como a FDA (EUA) e EFSA (Europa) confirmaram sua segurança. No Brasil, o processo de aprovação pela ANVISA está em andamento.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-aprovacao">
+          <button class="faq-question" aria-expanded="false">
+            <span>Tem aprovação regulatória no Brasil?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>A RUBRA está em processo de aprovação junto à ANVISA, seguindo a regulamentação de novos alimentos. Cingapura (2020) e os EUA (2023) já aprovaram carne cultivada para venda. O cenário regulatório global está evoluindo rapidamente e prevemos aprovação brasileira até 2026.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-sabor">
+          <button class="faq-question" aria-expanded="false">
+            <span>O sabor é igual ao da carne convencional?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim — porque é literalmente a mesma coisa no nível celular. A carne RUBRA é composta de fibras musculares bovinas reais, com o mesmo perfil de proteínas, gorduras e compostos de sabor (incluindo o Maillard ao cozinhar). Testes sensoriais cegos realizados com chefs e consumidores indicaram preferência equivalente ou superior em textura e suculência.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-vegetariano">
+          <button class="faq-question" aria-expanded="false">
+            <span>É vegetariana ou vegana?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>A carne RUBRA não é vegetariana nem vegana — é carne bovina real. Porém, é produzida sem sacrifício animal, o que a torna compatível com dietas flexitarianas e com os princípios do bem-estar animal. Vegetarianos éticos (aqueles que evitam carne pelo sofrimento animal) podem considerá-la uma opção alinhada aos seus valores.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-ogm">
+          <button class="faq-question" aria-expanded="false">
+            <span>É transgênica ou geneticamente modificada?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não. A RUBRA utiliza células bovinas com genoma íntegro, sem qualquer modificação genética. Não utilizamos técnicas de edição genética (CRISPR, etc.) no produto. As células são as mesmas que existem no músculo do animal — simplesmente cultivadas fora do corpo.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-preco">
+          <button class="faq-question" aria-expanded="false">
+            <span>Qual é o preço? Será acessível?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Atualmente, o custo de produção ainda é superior ao da carne convencional, posicionando o produto no segmento premium. Porém, a curva de redução de custos do setor é acelerada: o primeiro hambúrguer cultivado custou €250.000 em 2013; hoje, o custo de produção está abaixo de €10/kg e caindo. Nossa projeção é de paridade de preço com a carne premium convencional até 2028.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-sustentavel">
+          <button class="faq-question" aria-expanded="false">
+            <span>Realmente é mais sustentável?</span>
+            <span class="faq-chevron">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim, consideravelmente. Estudos publicados em <em>Nature Food</em> (2023) confirmam: 96% menos emissões de CO₂, 99% menos uso de solo e 82% menos consumo de água em comparação com a pecuária bovina convencional. O modelo de biorrefinaria da RUBRA eleva ainda mais essa performance ambiental, reaproveitando 100% dos subprodutos do processo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTATO / FOOTER ═══════════════ -->
+  <section id="contato" class="section contato-section">
+    <div class="container">
+      <div class="contato-grid">
+        <div class="contato-text" data-aos="fade-right">
+          <span class="section-tag">Fale Conosco</span>
+          <h2 class="section-title">Vamos <span class="gradient-text">Conversar</span></h2>
+          <p>Investidores, parceiros comerciais, chefs, jornalistas ou simplesmente curiosos — estamos abertos a todas as conversas que possam avançar nossa missão.</p>
+          <div class="contato-infos">
+            <div class="contato-info-item" id="contato-email">
+              <span>📧</span>
+              <span>contato@rubra.com.br</span>
+            </div>
+            <div class="contato-info-item" id="contato-local">
+              <span>📍</span>
+              <span>São Paulo, Brasil</span>
+            </div>
+            <div class="contato-info-item" id="contato-linkedin">
+              <span>🔗</span>
+              <span>linkedin.com/company/rubra-biotech</span>
+            </div>
+          </div>
+        </div>
+        <form class="contato-form" id="contato-form" data-aos="fade-left" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="form-nome">Nome</label>
+            <input type="text" id="form-nome" name="nome" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">E-mail</label>
+            <input type="email" id="form-email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-assunto">Assunto</label>
+            <select id="form-assunto" name="assunto">
+              <option value="">Selecione um assunto</option>
+              <option value="investimento">Investimento</option>
+              <option value="parceria">Parceria Comercial</option>
+              <option value="imprensa">Imprensa</option>
+              <option value="pesquisa">Pesquisa Acadêmica</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="form-mensagem">Mensagem</label>
+            <textarea id="form-mensagem" name="mensagem" rows="4" placeholder="Sua mensagem..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit-btn" id="form-submit-btn">Enviar Mensagem</button>
+          <div class="form-success" id="form-success" hidden>✅ Mensagem enviada! Retornaremos em breve.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">RUBRA</span>
+          <p>Carne cultivada. Futuro real.</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="#historia">Nossa História</a></li>
+            <li><a href="#como-produzimos">Como Produzimos</a></li>
+            <li><a href="#ciencia">A Ciência</a></li>
+            <li><a href="#produto">Nosso Produto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Mais</h5>
+          <ul>
+            <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+            <li><a href="#biorefinaria">Biorrefinaria</a></li>
+            <li><a href="#mercado">Mercado</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 RUBRA Biotech. Todos os direitos reservados.</p>
+        <p>Desenvolvido com 🔬 ciência e ♥ propósito.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
